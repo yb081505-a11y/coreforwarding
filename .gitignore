@@ -1,0 +1,10 @@
+*
+!.gitignore
+!index.html
+!favicon.png
+!img/
+!img/*.jpg
+!img/*.png
+!fonts/
+!fonts/*.woff2
+!fonts/OFL.txt
